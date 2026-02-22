@@ -1,0 +1,25 @@
+# ============================================
+# MobileNetV3 Flowers102 项目依赖
+# 环境: Windows + Python 3.8
+# ============================================
+
+# Deep Learning Framework
+torch>=1.10.0,<2.0.0
+torchvision>=0.11.0,<0.15.0
+
+# Data Processing
+numpy>=1.21.0,<1.24.0
+pillow>=9.0.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Progress Bar
+tqdm>=4.62.0
+
+# Logging
+tensorboard>=2.8.0
+
+# Scientific Computing
+scikit-learn>=1.0.0

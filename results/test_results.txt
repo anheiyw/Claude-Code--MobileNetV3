@@ -1,0 +1,9 @@
+MobileNetV3-LARGE Test Results
+============================================================
+
+Loss:          0.7225
+Top-1 Accuracy: 90.01%
+Top-5 Accuracy: 97.51%
+Precision:     89.42%
+Recall:        91.06%
+F1-Score:      89.65%
